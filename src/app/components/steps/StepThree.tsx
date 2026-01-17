@@ -2,17 +2,8 @@ import React from "react";
 import { Card } from "../ui/Card";
 import { Input } from "../ui/Input";
 import { Button } from "../ui/Button";
-import { isValidNumber } from "@/app/utils/calculations";
+import { StepThreeProps } from "@/app/interfaces";
 
-
-interface StepThreeProps {
-  currentUserIndex: number;
-  totalUsers: number;
-  currentUserName: string;
-  users: string[];
-  setCurrentUserName: (value: string) => void;
-  onAddUser: () => void;
-}
 
 export const StepThree: React.FC<StepThreeProps> = ({
   currentUserIndex,

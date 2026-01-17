@@ -1,17 +1,9 @@
 import React from "react";
 import { Card } from "../ui/Card";
 import { Button } from "../ui/Button";
-import { TableData } from "@/app/types";
 import { calculateColumnTotal } from "@/app/utils/calculations";
-import { Input } from "../ui/Input";
+import { StepFourProps } from "@/app/interfaces";
 
-
-interface StepFourProps {
-  users: string[];
-  tableData: TableData;
-  onCellChange: (rowIndex: number, colIndex: number, value: string) => void;
-  onReset: () => void;
-}
 
 export const StepFour: React.FC<StepFourProps> = ({
   users,

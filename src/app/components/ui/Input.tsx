@@ -1,14 +1,5 @@
+import { InputProps } from "@/app/interfaces";
 import React from "react";
-
-interface InputProps {
-  type?: "text" | "number";
-  value: string;
-  onChange: (value: string) => void;
-  onEnter?: () => void;
-  placeholder?: string;
-  min?: string;
-  className?: string;
-}
 
 export const Input: React.FC<InputProps> = ({
   type = "text",

@@ -6,13 +6,3 @@ export enum Step {
 }
 
 export type TableData = string[][];
-
-export interface AppState {
-  step: Step;
-  numUsers: string;
-  numRows: string;
-  users: string[];
-  currentUserIndex: number;
-  currentUserName: string;
-  tableData: TableData;
-}

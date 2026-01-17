@@ -3,12 +3,8 @@ import { Card } from "../ui/Card";
 import { Input } from "../ui/Input";
 import { Button } from "../ui/Button";
 import { isValidNumber } from "@/app/utils/calculations";
+import { StepOneProps } from "@/app/interfaces";
 
-interface StepOneProps {
-  numUsers: string;
-  setNumUsers: (value: string) => void;
-  onNext: () => void;
-}
 
 export const StepOne: React.FC<StepOneProps> = ({
   numUsers,

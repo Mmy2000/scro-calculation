@@ -4,7 +4,7 @@ import UserTableTracker from "./components/UserTableTracker";
 export default function Home() {
   return (
     <>
-      <UserTableTracker />;
+      <UserTableTracker />
     </>
   );
 }
